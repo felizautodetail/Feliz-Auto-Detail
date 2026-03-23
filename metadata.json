@@ -1,0 +1,5 @@
+{
+  "name": "Feliz Auto Detail",
+  "description": "Premium mobile auto detailing services. Experience the FELIZ difference with our professional interior, exterior, and ceramic coating packages.",
+  "requestFramePermissions": ["geolocation"]
+}
